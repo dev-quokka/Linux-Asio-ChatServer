@@ -301,7 +301,7 @@ void SessionManager::broadcast(...) {
 | Total elapsed  | 71.97s    | 68.17s    | -5.3%    |
 | Avg latency    | 183.05ms  | 160.05ms  | -12.6%   |
 | P95 latency    | 229.06ms  | 208.36ms  | -9.0%    |
-| Max latency    | 296.93ms  | 317.04ms  | +6.8%  |
+| Max latency    | 317.04ms  | 296.93ms  | -6.8%  |
 | Failures       | 0         | 0         | -        |
 
 <br>
